@@ -1,4 +1,8 @@
 This is the first version of the file.
 Second line added.
 Third line added.
+<<<<<<< HEAD
 Change from main branch.
+=======
+Change from feature branch.
+>>>>>>> feature-branch
